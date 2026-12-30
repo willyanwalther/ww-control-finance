@@ -1,0 +1,20 @@
+{
+  "name": "WW Control Finance",
+  "short_name": "WW Finance",
+  "description": "Controle financeiro pessoal",
+  "lang": "pt-BR",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c1222",
+  "theme_color": "#0a0f1c",
+  "icons": [
+    { "src": "icone.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icone.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Lançar", "url": "./?lancar=1" },
+    { "name": "Calendário", "url": "./#calendario" }
+  ]
+}
